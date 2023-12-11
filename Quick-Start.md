@@ -38,13 +38,17 @@
 ### Step three
 サンプル・プロジェクトをベースにして始める方法 [[link](https://docs.google.com/document/d/16QgawliF4B5EML_OU-ib5F5V9EeqPJkd6tnAE2layzs/edit?usp=sharing)]
 
-Code
-[photon_api_ue4_sample](https://github.com/juaxix/photon_api_ue4_sample) is used as the basic example of a multiplayer game. You can [build your own version](https://github.com/juaxix/photon_api_ue4_sample) via Unreal Editor using the plugin from the store. This is an example of how to access the code of the plugin from a game project.
+https://github.com/skyhelper321/PhotonUE/wiki/Photon-Cloud-API
 
-Useful Tip:
-You can use the plugin from C++ code in your project.
+Code
+[photon_api_ue4_sample](https://github.com/juaxix/photon_api_ue4_sample) は、マルチプレイヤーゲームの基本例として使用されています。ストアにあるプラグインを使用して、アンリアル エディタ経由で [独自のバージョンをビルド](https://github.com/juaxix/photon_api_ue4_sample) することができます。これは、ゲーム プロジェクトからプラグインのコードにアクセスする方法の例です。
+
+役に立つヒント:
+プロジェクトのC++コードからプラグインを使用することができます。
+
 
 YourProject.Build+
+```
 using System;
 using UnrealBuildTool;
 
@@ -59,8 +63,9 @@ public class YourProject : ModuleRules
 		PublicIncludePaths.AddRange(new string[] { "../Plugins/PhotonCloudAPI/Source/PhotonCloudAPI/Public" });
 	}
 }
-										
+```										
 C++ Game Mode example
+```
 YourGameModeBase.h
 
 #pragma once
@@ -81,9 +86,10 @@ class ROLLINGPHOTONCLOUD_API AYourGameModeBase : public AGameModeBase
   
   void GetSeamlessTravelActorList(bool bToTransition, TArray& ActorList) override;
 };
+```
 
 YourGameModeBase.cpp
-
+```
 #include "YourGameModeBase.h"
 #include "PhotonCloudAPIBPLibrary.h"
 #include "PhotonCloud.h"
@@ -93,17 +99,18 @@ AYourGameModeBase::AYourGameModeBase(const FObjectInitializer & ObjectInitialize
   bUseSeamlessTravel = true;
 }
 
-//You need to add here the Photon Cloud Mediator Actor to avoid it to be destroyed on level change
+//レベル変更時に破壊されるのを防ぐため、Photon Cloud Mediator Actorをここに追加する必要がある。
 void AYourGameModeBase::GetSeamlessTravelActorList(bool bToTransition, TArray& ActorList)
 {
   AActor* mediator = UPhotonCloudAPIBPLibrary::GetPhotonCloud();
   if (IsValid(mediator)) ActorList.Emplace(mediator);
 }
-Callouts
-If you need something special for your project related to this plugin [contact me](http://www.xixgames.com/contact) :).
+```
+### Callouts
+このプラグインに関連するプロジェクトで何か特別なものが必要な場合は[contact me](http://www.xixgames.com/contact) :).
 
-Bug finder
-Please if you find any bug in the plugin, report it in the [issues page](https://github.com/juaxix/photon_api_ue4_sample/issues), together we will make a better API!
+### Bug finder
+もしプラグインのバグを見つけたら、[issues page](https://github.com/juaxix/photon_api_ue4_sample/issues) に報告してください！
 
 
 

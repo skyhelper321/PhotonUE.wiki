@@ -5,8 +5,8 @@
 ## Download
 [デモ](https://github.com/juaxix/photon_api_ue4_sample) をコンパイルするには、プラグインを購入してダウンロードする必要があります。<br><br>
   
-## インストールとサンプルプロジェクトのダウンロード
-### ステップ1
+## Install
+### Step one
 - ランチャーからエンジンのバージョンをインストールしている場合は、次のステップに進んでください。
 
 - カスタムコピーを持っている場合： pluginsフォルダ（engineまたはproject）にプラグインをコピーするだけです。<br><br>
@@ -14,7 +14,7 @@
 **サンプルフォルダを取得する:** [from github](https://github.com/juaxix/photon_api_ue4_sample):<br>
 `git clone https://github.com/juaxix/photon_api_ue4_sample.git`<br><br><br>
 
-### ステップ2
+### Step two
 [Photon Cloud Dashboard.](https://dashboard.photonengine.com/en-US/publiccloud)からアプリのデータを取得します。 次に、アンリアル エディタ 4 でプロジェクトを開きます。
 
 **プロジェクト設定の photon config をチェック**
@@ -35,7 +35,7 @@
 - Groups: separate the network inside the same room<br><br>
 
 
-### ステップ3
+### Step three
 サンプル・プロジェクトをベースにして始める方法 [[link](https://docs.google.com/document/d/16QgawliF4B5EML_OU-ib5F5V9EeqPJkd6tnAE2layzs/edit?usp=sharing)]
 
 Code

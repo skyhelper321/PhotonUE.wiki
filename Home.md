@@ -6,7 +6,7 @@ Photon Cloud API UE4 Plugin ドキュメントへようこそ。<br>このラン
 
 ***
 
-Quick Start<br>
+[Quick Start](https://github.com/skyhelper321/PhotonUE/wiki/Quick-Start)<br>
 `Photon Cloud APIプラグインの使い始め方`
 
 Blueprints<br>

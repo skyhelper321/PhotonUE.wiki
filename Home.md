@@ -1,26 +1,26 @@
 
 ***
-
-始めるのは簡単です！
-Photon Cloud API UE4 Plugin ドキュメントへようこそ。このランディング ページでは、プラグインを使用して PhotonCloud を使用してゲームを作成する方法を説明します。
+<br>
+始めるのは簡単です！<br>
+Photon Cloud API UE4 Plugin ドキュメントへようこそ。<br>このランディング ページでは、プラグインを使用して PhotonCloud を使用してゲームを作成する方法を説明します。<br>
 
 ***
 
-Quick Start
-Photon Cloud APIプラグインの使い始め方
+Quick Start<br>
+`Photon Cloud APIプラグインの使い始め方`
 
-Blueprints
-プラグインとデモの内容
+Blueprints<br>
+`プラグインとデモの内容`
 
-Code Reference
-C++ およびブループリント API ドキュメント
+Code Reference<br>
+`C++ およびブループリント API ドキュメント`
 
-FAQs
-Photon、プラグイン、Unreal Engine に関するよくある質問
+FAQs<br>
+`Photon、プラグイン、Unreal Engine に関するよくある質問`
 
-Showcase
-Photon Cloud API プラグインを使用したゲーム
+Showcase<br>
+`Photon Cloud API プラグインを使用したゲーム`
 
-Demo & Project
-Photon Cloud APIプラグインを使用したデモ例
+Demo & Project<br>
+`Photon Cloud APIプラグインを使用したデモ例`
 

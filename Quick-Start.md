@@ -40,7 +40,7 @@
 
 https://github.com/skyhelper321/PhotonUE/wiki/Photon-Cloud-API
 
-Code
+### Code
 [photon_api_ue4_sample](https://github.com/juaxix/photon_api_ue4_sample) は、マルチプレイヤーゲームの基本例として使用されています。ストアにあるプラグインを使用して、アンリアル エディタ経由で [独自のバージョンをビルド](https://github.com/juaxix/photon_api_ue4_sample) することができます。これは、ゲーム プロジェクトからプラグインのコードにアクセスする方法の例です。
 
 役に立つヒント:
